@@ -1,0 +1,27 @@
+{
+  "name": "madis-films-web",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Sitio de Madis Films: estudio virtual con muro LED en Santiago. Frontend Bootstrap 5 SSR, backend Express + SQLite (CMS, CRM, cotizaciones, agenda, inventario, post venta, tickets, analítica con consentimiento).",
+  "scripts": {
+    "dev": "node --no-warnings --watch server.mjs",
+    "start": "NODE_ENV=production node --no-warnings server.mjs",
+    "start:win": "set NODE_ENV=production&& node --no-warnings server.mjs",
+    "check": "node --check server.mjs && for f in src/*.mjs src/components/*.mjs src/pages/*.mjs public/assets/scripts/*.js public/admin/app.js; do node --check $f || exit 1; done",
+    "build:logos": "python tools/build_logos.py",
+    "build:plan": "python tools/build_plan.py",
+    "video:hero": "node tools/encode-hero.mjs",
+    "figma": "python tools/figma-export/export.py http://localhost:3000 figma-import"
+  },
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "compression": "^1.8.0",
+    "dotenv": "^16.6.1",
+    "express": "^4.21.2",
+    "nodemailer": "^10.0.15"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

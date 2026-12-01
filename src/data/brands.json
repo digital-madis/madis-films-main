@@ -1,0 +1,123 @@
+[
+ {
+  "file": "virtual-production-academy",
+  "name": "Virtual Production Academy",
+  "fg": "#4FB3FF"
+ },
+ {
+  "file": "godox",
+  "name": "Godox",
+  "fg": "#FF3B30"
+ },
+ {
+  "file": "banco-de-chile",
+  "name": "Banco de Chile",
+  "fg": "#FFFFFF",
+  "bg": "#0B2A5B",
+  "extract": "light"
+ },
+ {
+  "file": "teleton",
+  "name": "Teletón",
+  "fg": "#E3051B"
+ },
+ {
+  "file": "vicon",
+  "name": "Vicon",
+  "fg": "#00AEEF"
+ },
+ {
+  "file": "publimetro",
+  "name": "Publimetro",
+  "fg": "#FFFFFF",
+  "bg": "#00A651",
+  "extract": "light"
+ },
+ {
+  "file": "tvn",
+  "name": "TVN",
+  "fg": "#FF2A3D"
+ },
+ {
+  "file": "mercado-libre",
+  "name": "Mercado Libre",
+  "fg": "#2D3277",
+  "bg": "#FFE600",
+  "fg2": "#FFFFFF",
+  "split": 150,
+  "rightColor": {
+   "x": 0.38,
+   "color": "#2D3277"
+  }
+ },
+ {
+  "file": "duoc-uc",
+  "name": "Duoc UC",
+  "fg": "#FFB81C"
+ },
+ {
+  "file": "loreal-professionnel-paris",
+  "name": "L’Oréal Professionnel Paris",
+  "fg": "#111111",
+  "bg": "#FFFFFF"
+ },
+ {
+  "file": "eugenia-mexico-miami",
+  "name": "Eugenia · México y Miami",
+  "fg": "#D8B47A"
+ },
+ {
+  "file": "amazon",
+  "name": "Amazon",
+  "fg": "#FFFFFF",
+  "fg2": "#FF9900",
+  "split": 120
+ },
+ {
+  "file": "tecomtel",
+  "name": "Tecomtel",
+  "fg": "#0096D6",
+  "fg2": "#38C6FF",
+  "split": 160
+ },
+ {
+  "file": "omoda",
+  "name": "OMODA",
+  "fg": "#111111",
+  "bg": "#FFFFFF"
+ },
+ {
+  "file": "feliz-group",
+  "name": "Feliz Group",
+  "fg": "#FF6B00"
+ },
+ {
+  "file": "asociacion-chilena-cinematografia",
+  "name": "Asociación Chilena de Cinematografía",
+  "fg": "#E2001A"
+ },
+ {
+  "file": "universidad-bernardo-ohiggins",
+  "name": "Universidad Bernardo O’Higgins",
+  "fg": "#1C9AD6"
+ },
+ {
+  "file": "patanym",
+  "name": "Patanym",
+  "fg": "#F4A300",
+  "fg2": "#FFFFFF",
+  "split": 160
+ },
+ {
+  "file": "dyga-chile",
+  "name": "DYGA Chile",
+  "fg": "#E30613"
+ },
+ {
+  "file": "felafc",
+  "name": "FELAFAC",
+  "fg": "#D4AF37",
+  "fg2": "#FFFFFF",
+  "split": 140
+ }
+]

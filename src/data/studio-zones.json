@@ -1,0 +1,16 @@
+{
+  "_nota": "Coordenadas en centímetros dentro del recinto (origen: esquina interior superior izquierda). Recinto 3550 × 2255 cm. Editar aquí actualiza el plano web, el PDF y el modelo 3D al ejecutar `npm run build:plan`.",
+  "zones": [
+    { "id": "acceso-principal", "n": 1, "x": 165, "y": 1115, "title": "Acceso principal", "short": "Acceso", "spec": "Puerta 1,93 m · ingreso de público", "text": "Entrada principal de invitados y público desde el exterior. Desde aquí se organiza acreditación, flujo de ingreso y evacuación." },
+    { "id": "hall-lateral", "n": 2, "x": 1296, "y": 2040, "title": "Ingreso y salida a camarines", "short": "Camarines", "spec": "Acceso de ingreso y salida a camarines", "text": "Ingreso y salida a camarines por el acceso lateral del estudio." },
+    { "id": "bodega", "n": 3, "x": 210, "y": 420, "title": "Bodega", "short": "Bodega", "spec": "Guardado técnico y utilería", "text": "Espacio de guardado para utilería, cajas de equipos y material de montaje durante la producción." },
+    { "id": "escaleras-control", "n": 4, "x": 165, "y": 1985, "title": "Kitchenette y escaleras", "short": "Kitchenette", "spec": "Kitchenette · escaleras al control de pantallas", "text": "El espacio cuenta con kitchenette y escaleras al segundo piso. Allí, el staff de apoyo opera el contenido de las pantallas LED y el techo LED, y se comunica por intercom." },
+    { "id": "catering", "n": 5, "x": 620, "y": 1590, "title": "Catering", "short": "Catering", "spec": "Barra / servicio", "text": "Punto de catering y barra junto al acceso lateral, con circulación independiente del área de escena." },
+    { "id": "lounge", "n": 6, "x": 760, "y": 380, "title": "Lounge", "short": "Lounge", "spec": "Sala de espera · talentos y clientes", "text": "Zona lounge con sillones para clientes, agencias y talentos; vista directa al set durante la grabación." },
+    { "id": "piso-escena", "n": 7, "x": 1250, "y": 1127, "title": "Piso de escena y público", "short": "Piso", "spec": "770 m² operativos · según guion", "text": "Superficie libre y multipropósito: auditorio 500, fiesta 600, cena 360 o lounge 300 personas, o set de grabación según guion." },
+    { "id": "pantalla-curva", "n": 8, "x": 2959, "y": 1652, "title": "Pantalla curva LED", "short": "Muro LED", "spec": "26,8 × 5,12 m · P2.5 · 10 bit", "text": "Muro LED curvo inmersivo (volumen LED). Reproduce entornos de Unreal Engine en tiempo real con tracking de cámara." },
+    { "id": "pantalla-cielo", "n": 9, "x": 2540, "y": 1127, "title": "Techo LED", "short": "Techo LED", "spec": "10,7 × 6,3 m · P7.0 · 8 bit", "text": "Techo LED suspendido sobre el set: aporta luz y reflejos reales al talento, vehículos y productos." },
+    { "id": "nucleo-procesamiento", "n": 10, "x": 3350, "y": 260, "title": "Núcleo de procesamiento", "short": "Control", "spec": "Servidores · tracking · Unreal Engine 5", "text": "Sala técnica con servidores de render, procesamiento LED y sistema de tracking. Aquí opera el equipo de Madis." },
+    { "id": "accesos-tecnicos", "n": 11, "x": 3290, "y": 1980, "title": "Pasillo técnico", "short": "Técnico", "spec": "Accesos detrás del muro", "text": "Circulación técnica detrás de la pantalla curva, con accesos superior e inferior para mantenimiento y cableado." }
+  ]
+}
