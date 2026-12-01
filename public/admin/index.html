@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <title>Madis Films · Panel de gestión</title>
+  <link rel="icon" href="/assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/assets/vendor/bootstrap.min.css">
+  <link rel="stylesheet" href="/admin/admin.css">
+  <script src="/assets/vendor/bootstrap.bundle.min.js" defer></script>
+  <script src="/admin/app.js" type="module"></script>
+</head>
+<body>
+  <div id="auth" class="auth" hidden>
+    <form class="auth-card" id="auth-form" novalidate>
+      <img src="/assets/images/logo-madis-films.svg" alt="Madis Films" width="110" height="66">
+      <h1 id="auth-title">Panel de gestión</h1>
+      <p class="muted" id="auth-sub">Ingresa con tu usuario (o correo) y contraseña.</p>
+      <div id="setup-fields" hidden><label class="form-label" for="a-name">Tu nombre</label><input class="form-control mb-3" id="a-name" autocomplete="name"></div>
+      <label class="form-label" for="a-email">Usuario o correo</label><input class="form-control mb-3" id="a-email" type="text" autocomplete="username" autocapitalize="none" spellcheck="false" required>
+      <label class="form-label" for="a-pass">Contraseña</label><input class="form-control" id="a-pass" type="password" autocomplete="current-password" required minlength="12">
+      <p class="form-text text-muted-mf" id="pass-hint" hidden>Mínimo 12 caracteres.</p>
+      <p class="auth-error" id="auth-error" role="alert"></p>
+      <button class="btn btn-mf w-100" type="submit" id="auth-btn">Ingresar</button>
+      <a class="small d-block text-center mt-3" href="/">← Volver al sitio</a>
+    </form>
+  </div>
+  <div id="app" class="app" hidden>
+    <aside class="sidebar" id="sidebar" aria-label="Módulos">
+      <a class="side-brand" href="#/"><img src="/assets/images/logo-madis-films.svg" alt="Madis Films" width="64" height="38"><span>Gestión</span></a>
+      <nav id="nav"></nav>
+      <div class="side-user"><span id="me-name"></span><small id="me-role"></small><button class="btn btn-sm btn-ghost w-100 mt-2" id="logout">Cerrar sesión</button></div>
+    </aside>
+    <div class="main">
+      <header class="topbar"><button class="btn btn-ghost d-lg-none" id="menu-btn" aria-label="Menú">☰</button><h1 id="view-title">Inicio</h1><div class="topbar-actions"><a class="btn btn-ghost btn-sm" href="/" target="_blank" rel="noopener">Ver sitio ↗</a></div></header>
+      <main id="view" tabindex="-1"></main>
+    </div>
+  </div>
+  <div class="offcanvas offcanvas-end drawer" tabindex="-1" id="drawer" aria-labelledby="drawer-title"><div class="offcanvas-header"><h2 class="offcanvas-title h5" id="drawer-title"></h2><button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button></div><div class="offcanvas-body" id="drawer-body"></div></div>
+  <div class="toast-zone" id="toasts" aria-live="polite"></div>
+</body>
+</html>
